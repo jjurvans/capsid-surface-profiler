@@ -1,7 +1,10 @@
 # capsid-surface-profiler
 Python pipeline for identifying complete viral capsids from RCSB PDB and quantifying their surface physicochemical properties.
 
-## 1. `01_fetch_rcsb_viruses.py`
+<img width="1773" height="677" alt="CapsidSurface" src="https://github.com/user-attachments/assets/67afb8e4-d5c7-407d-916f-f5a159ed5d84" />
+
+
+### 1. `Fetch_rcsb_viruses.py`
 
 Searches RCSB PDB for experimental structures with the structure keyword `VIRUS` and retrieves entry-, biological assembly-, and polymer entity-level metadata.
 
@@ -12,7 +15,7 @@ Searches RCSB PDB for experimental structures with the structure keyword `VIRUS`
 - `rcsb_virus_assemblies.csv` — biological assembly, symmetry, stoichiometry, molecular weight, modeled residues, etc.
 - `rcsb_virus_entities.csv` — polymer descriptions, source organisms, taxonomy, sequences, etc.
 
-## 2. `02_filter_capsids.py`
+### 2. `Filter_capsids.py`
 
 Filters the RCSB results to identify likely complete viral particles.
 
@@ -38,7 +41,7 @@ Additional CSV files contain all, uncertain, and rejected structures for inspect
 
 > **Note:** Envelope status is not currently filtered at this stage.
 
-## 3. `03_capsid_surface.py`
+### 3. `Capsid_surface.py`
 
 Downloads the selected biological assemblies in mmCIF format and calculates physicochemical properties of the external capsid surface.
 
@@ -60,7 +63,7 @@ Calculated properties include:
 - hydrophobic surface fraction;
 - largest hydrophobic patch.
 
-## Adjustable parameters
+### Adjustable parameters
 
 The main surface-analysis parameters are:
 
