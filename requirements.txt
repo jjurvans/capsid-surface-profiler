@@ -1,0 +1,6 @@
+biopython==1.88
+freesasa==2.2.1
+numpy==2.5.2
+pandas==3.0.5
+requests==2.34.2
+scipy==1.18.0
