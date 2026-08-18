@@ -77,3 +77,14 @@ The main surface-analysis parameters are:
 - `CHARGE_EPS` — threshold for classifying surface charge as positive, negative, or neutral.
 
 Filtering thresholds and keyword lists in `02_filter_capsids.py` can also be modified if different particle-selection criteria are required.
+
+---
+### Contact
+
+This repository is maintained by Jaana Jurvansuu, PhD, Adjunct Professor, Tampere University, AIvoa — Applied AI and Modelling for Biological Sciences.  
+
+For collaboration or implementation enquiries, please connect via [LinkedIn](https://www.linkedin.com/in/jaanajurvansuu/).
+
+### **Note**
+
+The original scripts were generated with assistance from ChatGPT (OpenAI) and has been subsequently reviewed, modified, and tested by the repository author.
